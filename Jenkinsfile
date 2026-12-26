@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     stages {
-        stage('Hello') {
+        stage('Hello from Github') {
             steps {
                 echo 'Hello World from my Git repository'
                 sh '''
