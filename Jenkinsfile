@@ -2,13 +2,21 @@ pipeline {
     agent any
 
     stages {
-        stage('Hello from Github') {
+        stage('Build') {
+            agent {
+                docker {
+                    image  'node:18-alpine'
+                    reuseNode: true
+                }
+            }
             steps {
-                echo 'Hello World from my Git repository'
                 sh '''
-                    hostname
-                    whoami
-                    date
+                    ls -la
+                    node --version
+                    npm --version
+                    npm ci
+                    npm run build
+                    ls -la
                 '''
             }
         }
