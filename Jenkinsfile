@@ -28,6 +28,7 @@ pipeline {
                     whoami
                     date
                     ls -la
+                    npm test
                 '''
            } 
         }        
