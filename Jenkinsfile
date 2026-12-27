@@ -19,14 +19,15 @@ pipeline {
                     ls -la
                 '''
             }
-        }
-
-        stage('Test')
-            steps {
+        stage('Test') {
+           steps {
                 sh '''
                     hostname
                     whoami
                     date
-            }
+                '''
+           } 
+        }
+        }            
     }
 }
