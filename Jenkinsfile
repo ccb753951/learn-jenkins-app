@@ -20,13 +20,14 @@ pipeline {
                 '''
             }
         }   
-        
+
         stage('Test') {
            steps {
                 sh '''
                     hostname
                     whoami
                     date
+                    ls -la
                 '''
            } 
         }        
